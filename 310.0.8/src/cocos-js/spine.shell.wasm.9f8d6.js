@@ -1,0 +1,1 @@
+__tt_define__("src/cocos-js/spine.shell.wasm.9f8d6.js",(function(s,e,t,n,c,i,u,f,r,o,_,a,d,l,m,p){System.register([],(function(s){"use strict";return{execute:function(){s("default","assets/spine-BBnKYpzQ.wasm")}}}))}));

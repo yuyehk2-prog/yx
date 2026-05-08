@@ -1,0 +1,1 @@
+__tt_define__("pc_interactive_adapter.js",(function(e,t,i,m,n,o,_,r,a,c,l,d,f,h,u,W){function p(e){mo&&mo.emitter&&mo.emitter.emit&&mo.emitter.emit("OnMouseWheel",e.deltaY)}tt.onWheel&&tt.onWheel(p)}));

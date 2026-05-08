@@ -1,0 +1,1 @@
+__tt_define__("src/cocos-js/spine_js.shell.mem.61eb7.js",(function(e,s,t,n,i,c,r,u,_,f,m,o,j,l,a,b){System.register([],(function(e){"use strict";return{execute:function(){e("default","assets/spine.js.mem-SHr00x7M.bin")}}}))}));

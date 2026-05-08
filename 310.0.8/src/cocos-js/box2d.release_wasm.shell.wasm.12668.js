@@ -1,0 +1,1 @@
+__tt_define__("src/cocos-js/box2d.release_wasm.shell.wasm.12668.js",(function(e,s,t,a,c,n,r,o,u,i,_,f,l,m,d,w){System.register([],(function(e){"use strict";return{execute:function(){e("default","assets/box2d.release.wasm-FOUq4jPK.wasm")}}}))}));

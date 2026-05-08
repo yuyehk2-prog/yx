@@ -1,0 +1,1 @@
+__tt_define__("src/cocos-js/_commonjsHelpers.9073a.js",(function(e,t,n,c,o,r,s,u,_,f,i,l,a,d,j,p){System.register([],(function(e){"use strict";return{execute:function(){e("g",(function(e){return e&&e.__esModule&&Object.prototype.hasOwnProperty.call(e,"default")?e.default:e}))}}}))}));
